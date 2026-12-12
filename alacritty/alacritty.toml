@@ -1,0 +1,92 @@
+[window]
+# He uses a padding of 5 for a clean look [00:05:01]
+padding = { x = 5, y = 5 }
+# Default opacity is 1.0, but he mentions 0.5 for transparency [00:06:42]
+opacity = 0.85
+blur = true
+# startup_mode = "Fullscreen"
+[scrolling]
+# He sets history to 10,000 lines [00:05:53]
+history = 10000
+# Multiplier of 3 makes mouse scrolling faster [00:06:04]
+multiplier = 3
+
+[font]
+size = 20
+
+[font.normal]
+family = "CaskaydiaCove Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "CaskaydiaCove Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "CaskaydiaCove Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "CaskaydiaCove Nerd Font"
+style = "Bold Italic"
+# This part ensures icons don't look cramped
+#[font.offset]
+#x = 0
+#y = 1
+
+[cursor]
+# He prefers the default Block, but shows how to use Beam or Underline [00:08:32]
+style = { shape = "Block", blinking = "Off" }
+
+[colors]
+# Eric mentions he copies his themes from GitHub. 
+# Below is a standard dark theme similar to the one shown [00:08:04]
+[colors.primary]
+background = "#24273a"
+foreground = "#cad3f5"
+dim_foreground = "#a5adcb"
+bright_foreground = "#cad3f5"
+
+[colors.cursor]
+cursor = "#f4dbd6"
+text = "#24273a"
+
+[colors.selection]
+background = "#5b6078"
+text = "#cad3f5"
+
+[colors.normal]
+black = "#494d64"
+red = "#ed8796"
+green = "#a6da95"
+yellow = "#eed49f"
+blue = "#8aadf4"
+magenta = "#f5bde6"
+cyan = "#8bd5ca"
+white = "#b8c0e0"
+
+[colors.bright]
+black = "#5b6078"
+red = "#ed8796"
+green = "#a6da95"
+yellow = "#eed49f"
+blue = "#8aadf4"
+magenta = "#f5bde6"
+cyan = "#8bd5ca"
+white = "#a5adcb"
+
+[colors.search.matches]
+foreground = "#24273a"
+background = "#a5adcb"
+
+[colors.search.focused_match]
+foreground = "#24273a"
+background = "#a6da95"
+
+[colors.footer_bar]
+foreground = "#24273a"
+background = "#a5adcb"
+
+[terminal.shell]
+program = "/usr/bin/zellij"
+args = ["--layout", "compact"]
