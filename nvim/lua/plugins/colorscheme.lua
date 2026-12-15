@@ -18,9 +18,25 @@ return {
     opts = {
       transparent_background = true,
       float = {
-        transparent = true, -- Makes floating windows transparent
+        transparent = true,
         solid = false,
       },
+      integrations = {
+        blink_cmp = true,
+      },
+      custom_highlights = function(colors)
+        return {
+          -- Autocomplete dropdown
+          BlinkCmpMenu = { bg = colors.mantle },
+          BlinkCmpMenuBorder = { fg = colors.blue, bg = colors.mantle },
+          BlinkCmpMenuSelection = { bg = colors.surface1, style = { "bold" } },
+
+          -- Documentation window (Ctrl + Space)
+          BlinkCmpDoc = { bg = colors.mantle },
+          BlinkCmpDocBorder = { fg = colors.blue, bg = colors.mantle },
+          BlinkCmpDocSeparator = { fg = colors.surface1, bg = colors.mantle },
+        }
+      end,
     },
   },
 
