@@ -7,10 +7,12 @@ return {
       ["<C-k>"] = { "select_prev", "fallback_to_mappings" },
     },
     completion = {
+      -- Adds a rounded frame to the autocompletion dropdown window
       menu = {
         border = "rounded",
         winhighlight = "Normal:BlinkCmpMenu,FloatBorder:BlinkCmpMenuBorder,CursorLine:BlinkCmpMenuSelection,Search:None",
       },
+      -- Adds a rounded frame to the show documentation window
       documentation = {
         window = {
           border = "rounded",

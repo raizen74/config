@@ -27,14 +27,18 @@ return {
       custom_highlights = function(colors)
         return {
           -- Autocomplete dropdown
-          BlinkCmpMenu = { bg = colors.mantle },
-          BlinkCmpMenuBorder = { fg = colors.blue, bg = colors.mantle },
-          BlinkCmpMenuSelection = { bg = colors.surface1, style = { "bold" } },
+          BlinkCmpMenu = { bg = "NONE", fg = colors.surface1 }, -- core block, "NONE" is transparent
+          BlinkCmpMenuBorder = { bg = "NONE", fg = colors.mauve }, -- border frame
+          BlinkCmpMenuSelection = { bg = colors.surface1, fg = colors.pink, bold = true }, -- line selected
 
           -- Documentation window (Ctrl + Space)
-          BlinkCmpDoc = { bg = colors.mantle },
-          BlinkCmpDocBorder = { fg = colors.blue, bg = colors.mantle },
-          BlinkCmpDocSeparator = { fg = colors.surface1, bg = colors.mantle },
+          BlinkCmpDoc = { bg = "NONE" },
+          BlinkCmpDocBorder = { bg = "NONE", fg = colors.peach },
+          BlinkCmpDocSeparator = { bg = colors.red, fg = colors.surface1 },
+
+          -- Hover window (K)
+          NoiceHover = { bg = "NONE", fg = colors.sapphire },
+          NoiceHoverBorder = { bg = "NONE", fg = colors.sapphire },
         }
       end,
     },

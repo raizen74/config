@@ -4,15 +4,16 @@ return {
   opts = {
     views = {
       hover = {
+        -- Adds a rounded frame to the Hover (K) window
         border = {
           style = "rounded",
         },
-        -- win_options = {
-        --   winhighlight = {
-        --     Normal = "NoiceHover",
-        --     FloatBorder = "NoiceHoverBorder",
-        --   },
-        -- },
+        win_options = {
+          winhighlight = {
+            Normal = "NoiceHover",
+            FloatBorder = "NoiceHoverBorder",
+          },
+        },
       },
     },
   },
