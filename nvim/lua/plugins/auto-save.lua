@@ -13,7 +13,7 @@ return {
         cancel_deferred_save = { "InsertEnter" },
       },
       -- Optional: set noautocmd = true if you don't want auto-save to trigger format-on-save
-      noautocmd = false,
+      noautocmd = true,
     },
   },
 }
