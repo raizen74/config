@@ -7,3 +7,4 @@ vim.opt.scrolloff = 8 -- Keeps 8 lines visible above/below the cursor
 vim.opt.sidescrolloff = 8 -- Keeps 8 columns visible left/right
 vim.opt.wrap = false -- Disables word wrapping by default
 vim.opt.timeoutlen = 150 -- Reduces the wait for ambiguous key mappings like jk
+vim.g.lazyvim_python_lsp = "ty" -- Install ty with uv first: uv tool install ty

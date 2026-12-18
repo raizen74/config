@@ -29,15 +29,14 @@ return {
           -- Autocomplete dropdown
           BlinkCmpMenu = { bg = "NONE", fg = colors.surface1 }, -- core block, "NONE" is transparent
           BlinkCmpMenuBorder = { bg = "NONE", fg = colors.mauve }, -- border frame
-          BlinkCmpMenuSelection = { bg = colors.surface1, fg = colors.pink, bold = true }, -- line selected
+          BlinkCmpMenuSelection = { bg = colors.surface1, fg = colors.mauve, bold = true }, -- line selected
 
           -- Documentation window (Ctrl + Space)
           BlinkCmpDoc = { bg = "NONE" },
           BlinkCmpDocBorder = { bg = "NONE", fg = colors.peach },
-          BlinkCmpDocSeparator = { bg = colors.red, fg = colors.surface1 },
-
+          BlinkCmpDocSeparator = { bg = "NONE", fg = colors.peach },
           -- Hover window (K)
-          NoiceHover = { bg = "NONE", fg = colors.sapphire },
+          NoiceHover = { bg = "NONE", fg = colors.peach },
           NoiceHoverBorder = { bg = "NONE", fg = colors.sapphire },
         }
       end,
